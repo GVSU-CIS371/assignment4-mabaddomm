@@ -24,4 +24,7 @@ type BeverageType = {
   syrup: SyrupType;
   creamer: CreamerType;
 };
+
+
+
 export type { BaseBeverageType, CreamerType, SyrupType, BeverageType };

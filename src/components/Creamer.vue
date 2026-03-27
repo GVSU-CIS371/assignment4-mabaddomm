@@ -4,7 +4,14 @@
   </div>
 </template>
 
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { computed } from "vue";
+import { useBeverageStore } from "../stores/beverageStore";
+const beverageStore = useBeverageStore();
+const newColor = computed(() => beverageStore.currentCream.color)
+
+</script>
+
 <style lang="scss" scoped>
 .froth {
   overflow: visible;
@@ -17,7 +24,7 @@
 }
 .foam {
   display: block;
-  background: #e4e0d2;
+  background: v-bind(newColor);
   border-radius: 30px;
   height: 40px;
   width: 40px;
